@@ -1,0 +1,2 @@
+import { DashboardTop } from "@/components/dashboard-shell";import { ReportTable } from "@/components/report-table";
+export default function Reportes(){return <><DashboardTop eyebrow="Historial" title="Mis reportes"/><section className="panel table-panel"><div className="panel-heading"><h2>Análisis guardados</h2><span className="badge badge-ok">Persistencia demo local</span></div><ReportTable/></section></>}
